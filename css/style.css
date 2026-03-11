@@ -1,0 +1,269 @@
+/* colour scheme - space/alien theme */
+:root {
+  --space-bg: #e8eaf6;
+  --space-outer: #0b102a;
+  --space-mid: #5c6bc0;
+  --space-dark: #303f9f;
+  --green-alien: #69bb7b;
+  --form-bg: #f3f4fb;
+  --heading-col: #1a1f5e;
+  --body-col: #2e3250;
+  --page-white: #ffffff;
+  --border-col: #c5cae9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--body-col);
+  background-color: var(--space-outer);
+}
+
+/* header banner */
+.top-header {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+.header-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* h1 title over the header image */
+.header-heading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Oxanium", sans-serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--page-white);
+  white-space: nowrap;
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
+/* nav */
+.main-nav {
+  background-color: var(--page-white);
+  border-bottom: 2px solid var(--space-mid);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  width: 100%;
+}
+
+.menu-entry {
+  flex: 1;
+  border-right: 1px solid var(--border-col);
+  text-align: center;
+}
+
+.menu-entry:last-child {
+  border-right: none;
+}
+
+.menu-link {
+  display: block;
+  padding: 0.75rem 0;
+  text-decoration: none;
+  font-family: "Nunito", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--heading-col);
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.menu-link:hover {
+  background-color: var(--space-bg);
+  color: var(--space-dark);
+}
+
+/* white content section */
+.content-area {
+  background-color: var(--page-white);
+  padding: 2.2rem clamp(1rem, 4vw, 2.8rem) 3rem;
+}
+
+@media (min-width: 992px) {
+  .content-area {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 3rem 4rem 3.5rem;
+    border-radius: 14px;
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* article */
+.main-article {
+  margin-bottom: 2.8rem;
+  overflow: hidden;
+}
+
+.article-heading {
+  font-family: "Oxanium", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--heading-col);
+  margin-bottom: 1rem;
+}
+
+/* floated article image */
+.article-photo {
+  float: left;
+  width: 178px;
+  height: 138px;
+  object-fit: cover;
+  margin: 0 1.3rem 0.8rem 0;
+  border: 3px solid var(--space-bg);
+}
+
+.article-para {
+  font-size: 0.87rem;
+  color: var(--body-col);
+  text-align: justify;
+}
+
+/* facts */
+.facts-block {
+  margin-bottom: 2.8rem;
+}
+
+.fact-points {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+.point {
+  font-size: 0.86rem;
+  color: var(--body-col);
+  margin-bottom: 0.35rem;
+}
+
+/* contact form */
+.contact-block {
+  margin-bottom: 1rem;
+}
+
+.enquiry-form {
+  background-color: var(--form-bg);
+  border: 1px solid var(--border-col);
+  padding: 1.6rem;
+}
+
+/* using p tags as rows */
+.form-row {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.form-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.lbl {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--heading-col);
+  margin-bottom: 0.25rem;
+}
+
+.txt-input {
+  width: 100%;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.87rem;
+  font-family: "Nunito", sans-serif;
+  color: var(--body-col);
+  background: var(--page-white);
+  border: 1px solid var(--border-col);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.txt-input:focus {
+  border-color: var(--space-dark);
+}
+
+.txt-area {
+  resize: vertical;
+  min-height: 88px;
+}
+
+/* radio fieldset */
+.radio-set {
+  border: none;
+  padding: 0;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.radio-set legend {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--heading-col);
+  margin-bottom: 0.4rem;
+}
+
+.radio-set label {
+  font-size: 0.86rem;
+  color: var(--body-col);
+  margin-right: 1.3rem;
+  cursor: pointer;
+}
+
+/* send button - flat, no rounded corners */
+.submit-btn {
+  display: inline-block;
+  padding: 0.42rem 1.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-family: "Nunito", sans-serif;
+  background-color: var(--space-dark);
+  color: var(--page-white);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: var(--space-mid);
+}
+
+/* footer */
+.bottom-bar {
+  background-color: var(--page-white);
+  border-top: 1px solid var(--border-col);
+  padding: 0.65rem clamp(1rem, 4vw, 2.8rem);
+  text-align: right;
+  font-size: 0.78rem;
+  color: var(--body-col);
+}

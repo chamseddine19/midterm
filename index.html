@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beyond The Stars</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&family=Nunito:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top-header">
+      <img
+        class="header-photo"
+        src="images/alien-wide.jpg"
+        alt="alien landscape under a dark sky"
+      />
+      <h1 class="header-heading">Beyond The Stars</h1>
+    </header>
+
+    <nav class="main-nav">
+      <ul class="menu">
+        <li class="menu-entry"><a class="menu-link" href="#top">Home</a></li>
+        <li class="menu-entry">
+          <a class="menu-link" href="#quick-facts">Facts</a>
+        </li>
+        <li class="menu-entry">
+          <a class="menu-link" href="#contact-box">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="content-area" id="top">
+      <article class="main-article">
+        <h2 class="article-heading">Life of an Alien</h2>
+        <!-- photo sits on the left, text fills the right side -->
+        <img
+          class="article-photo"
+          src="images/alien.jpg"
+          alt="close up of an alien figure"
+        />
+        <p class="article-para">
+          Aliens, or extraterrestrial beings, are life forms that would
+          originate from somewhere other than planet Earth. While no confirmed
+          contact has ever been made, the concept of alien life covers a wide
+          range of possibilities, from simple single-celled microbes living
+          beneath the ice of a distant moon, to highly advanced civilisations
+          capable of travelling between star systems. Scientists believe that if
+          alien life exists, it would have evolved to suit the specific
+          conditions of its home environment, meaning it could look and function
+          completely differently from any life we know on Earth. Some alien life
+          forms might breathe gases that are toxic to humans, survive in extreme
+          temperatures, or perceive the world through senses we cannot even
+          imagine. In popular culture, aliens are often depicted as small grey
+          humanoids with large black eyes, long thin limbs, and oversized heads.
+          This image became common in the 20th century following a wave of
+          reported UFO sightings and alleged close encounters. However,
+          scientists point out that real extraterrestrial life would likely bear
+          no resemblance to these portrayals at all. An alien evolving on a
+          high-gravity planet might be short and incredibly dense, while one
+          developing on a low-gravity world could grow tall and fragile. On
+          planets with very little light, beings might develop enormous eyes or
+          rely entirely on sound and vibration to navigate their surroundings.
+          Some researchers theorise that the most advanced alien civilisations
+          could be so different from us that we might not even recognise them as
+          living beings at first contact. They could exist as pure energy, as
+          vast distributed networks spread across entire solar systems, or as
+          beings that experience time in a completely different way than we do.
+          The study of what alien life might look like is called xenobiology,
+          and it draws on chemistry, physics, and evolutionary biology to
+          imagine life built from entirely different foundations than our own.
+          Whether aliens are microscopic or enormous, peaceful or dangerous,
+          nearby or impossibly far away, the search for them continues to drive
+          some of the most exciting and meaningful science of our time. Every
+          new telescope launched, every Mars rover deployed, and every ocean
+          moon explored brings humanity one step closer to answering the oldest
+          question we have ever asked: are we alone?
+        </p>
+      </article>
+
+      <div class="facts-block" id="quick-facts">
+        <h2 class="article-heading">Facts About Aliens</h2>
+        <ul class="fact-points">
+          <li class="point">
+            Aliens would likely look nothing like humans since their bodies
+            would evolve to match their own planet's gravity, atmosphere, and
+            light levels.
+          </li>
+          <li class="point">
+            The grey alien image seen in movies became popular after the 1947
+            Roswell incident, where an unidentified object crashed in New
+            Mexico.
+          </li>
+          <li class="point">
+            Some scientists believe microbial alien life is far more likely to
+            exist than intelligent life, possibly living underground or in
+            subsurface oceans.
+          </li>
+          <li class="point">
+            If an alien civilisation is millions of years more advanced than us,
+            their technology would appear completely indistinguishable from
+            magic.
+          </li>
+          <li class="point">
+            The Fermi Paradox asks why, if aliens likely exist, we have never
+            detected any clear sign of them despite decades of searching the
+            sky.
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-block" id="contact-box">
+        <h2 class="article-heading">Contact to learn more</h2>
+        <form class="enquiry-form" method="post" action="#">
+          <p class="form-row">
+            <label class="lbl" for="sender-name">Your Name</label>
+            <input
+              class="txt-input"
+              type="text"
+              id="sender-name"
+              name="sender-name"
+              placeholder="Enter your full name"
+            />
+          </p>
+
+          <p class="form-row">
+            <label class="lbl" for="sender-email">Your Email</label>
+            <input
+              class="txt-input"
+              type="email"
+              id="sender-email"
+              name="sender-email"
+              placeholder="Enter your email address"
+            />
+          </p>
+
+          <p class="form-row">
+            <label class="lbl" for="sender-note">Your Message</label>
+            <textarea
+              class="txt-input txt-area"
+              id="sender-note"
+              name="sender-note"
+              placeholder="Write your message here"
+            ></textarea>
+          </p>
+
+          <fieldset class="radio-set">
+            <legend class="lbl">Do you believe in aliens?</legend>
+            <label for="opt-yes"
+              ><input type="radio" id="opt-yes" name="belief" value="yes" />
+              Yes</label
+            >
+            <label for="opt-no"
+              ><input type="radio" id="opt-no" name="belief" value="no" />
+              No</label
+            >
+            <label for="opt-maybe"
+              ><input type="radio" id="opt-maybe" name="belief" value="maybe" />
+              Maybe</label
+            >
+          </fieldset>
+
+          <button class="submit-btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bottom-bar">
+      <p>&copy; Beyond The Stars.</p>
+    </footer>
+  </body>
+</html>
